@@ -1,0 +1,97 @@
+Z:\Tp forms\obj\Debug\net9.0\rpswa.dswa.cache.json
+Z:\Tp forms\obj\Debug\net9.0\Tp forms.GeneratedMSBuildEditorConfig.editorconfig
+Z:\Tp forms\obj\Debug\net9.0\Tp forms.AssemblyInfoInputs.cache
+Z:\Tp forms\obj\Debug\net9.0\Tp forms.AssemblyInfo.cs
+Z:\Tp forms\obj\Debug\net9.0\Tp forms.csproj.CoreCompileInputs.cache
+Z:\Tp forms\obj\Debug\net9.0\Tp forms.MvcApplicationPartsAssemblyInfo.cache
+Z:\Tp forms\obj\Debug\net9.0\Tp forms.RazorAssemblyInfo.cache
+Z:\Tp forms\obj\Debug\net9.0\Tp forms.RazorAssemblyInfo.cs
+Z:\Tp forms\obj\Debug\net9.0\Tp forms.sourcelink.json
+Z:\Tp forms\bin\Debug\net9.0\appsettings.Development.json
+Z:\Tp forms\bin\Debug\net9.0\appsettings.json
+Z:\Tp forms\bin\Debug\net9.0\Tp forms.staticwebassets.runtime.json
+Z:\Tp forms\bin\Debug\net9.0\Tp forms.staticwebassets.endpoints.json
+Z:\Tp forms\bin\Debug\net9.0\Tp forms.exe
+Z:\Tp forms\bin\Debug\net9.0\Tp forms.deps.json
+Z:\Tp forms\bin\Debug\net9.0\Tp forms.runtimeconfig.json
+Z:\Tp forms\bin\Debug\net9.0\Tp forms.dll
+Z:\Tp forms\bin\Debug\net9.0\Tp forms.pdb
+Z:\Tp forms\obj\Debug\net9.0\rjimswa.dswa.cache.json
+Z:\Tp forms\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+Z:\Tp forms\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+Z:\Tp forms\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+Z:\Tp forms\obj\Debug\net9.0\scopedcss\bundle\Tp forms.styles.css
+Z:\Tp forms\obj\Debug\net9.0\scopedcss\projectbundle\Tp forms.bundle.scp.css
+Z:\Tp forms\obj\Debug\net9.0\compressed\4ggd1afykd-b9sayid5wm.gz
+Z:\Tp forms\obj\Debug\net9.0\compressed\nz1twrmx5v-61n19gt1b8.gz
+Z:\Tp forms\obj\Debug\net9.0\compressed\22aibqk9r7-xtxxf3hu2r.gz
+Z:\Tp forms\obj\Debug\net9.0\compressed\ru122wsd3i-bqjiyaj88i.gz
+Z:\Tp forms\obj\Debug\net9.0\compressed\vub6k0ub1r-c2jlpeoesf.gz
+Z:\Tp forms\obj\Debug\net9.0\compressed\xbls4g6tek-erw9l3u2r3.gz
+Z:\Tp forms\obj\Debug\net9.0\compressed\1wy27bwxxa-aexeepp0ev.gz
+Z:\Tp forms\obj\Debug\net9.0\compressed\9bn6ivoq1a-d7shbmvgxk.gz
+Z:\Tp forms\obj\Debug\net9.0\compressed\w3dkfsbdkf-ausgxo2sd3.gz
+Z:\Tp forms\obj\Debug\net9.0\compressed\pcpg4mh77g-k8d9w2qqmf.gz
+Z:\Tp forms\obj\Debug\net9.0\compressed\tdtkgqdqqe-cosvhxvwiu.gz
+Z:\Tp forms\obj\Debug\net9.0\compressed\urdbyslz62-ub07r2b239.gz
+Z:\Tp forms\obj\Debug\net9.0\compressed\cabq5xul5f-fvhpjtyr6v.gz
+Z:\Tp forms\obj\Debug\net9.0\compressed\yskiqpv8jr-b7pk76d08c.gz
+Z:\Tp forms\obj\Debug\net9.0\compressed\6y00id57oc-fsbi9cje9m.gz
+Z:\Tp forms\obj\Debug\net9.0\compressed\n8ryhwz0v8-rzd6atqjts.gz
+Z:\Tp forms\obj\Debug\net9.0\compressed\lzsmnz6vnn-ee0r1s7dh0.gz
+Z:\Tp forms\obj\Debug\net9.0\compressed\z2omt6lb3v-dxx9fxp4il.gz
+Z:\Tp forms\obj\Debug\net9.0\compressed\99ej3j74il-jd9uben2k1.gz
+Z:\Tp forms\obj\Debug\net9.0\compressed\uol3av6m7u-khv3u5hwcm.gz
+Z:\Tp forms\obj\Debug\net9.0\compressed\gwsuk7aruk-r4e9w2rdcm.gz
+Z:\Tp forms\obj\Debug\net9.0\compressed\h8otaebrzj-lcd1t2u6c8.gz
+Z:\Tp forms\obj\Debug\net9.0\compressed\h930o2tx2h-c2oey78nd0.gz
+Z:\Tp forms\obj\Debug\net9.0\compressed\00ndb43j76-tdbxkamptv.gz
+Z:\Tp forms\obj\Debug\net9.0\compressed\aw611fzatb-j5mq2jizvt.gz
+Z:\Tp forms\obj\Debug\net9.0\compressed\mamr7feusk-06098lyss8.gz
+Z:\Tp forms\obj\Debug\net9.0\compressed\t64pu8pbyq-nvvlpmu67g.gz
+Z:\Tp forms\obj\Debug\net9.0\compressed\7353uzn0wl-s35ty4nyc5.gz
+Z:\Tp forms\obj\Debug\net9.0\compressed\lb8r2czn9s-pj5nd1wqec.gz
+Z:\Tp forms\obj\Debug\net9.0\compressed\ssbm4e53zc-46ein0sx1k.gz
+Z:\Tp forms\obj\Debug\net9.0\compressed\20261oseps-v0zj4ognzu.gz
+Z:\Tp forms\obj\Debug\net9.0\compressed\bjm2o439gs-37tfw0ft22.gz
+Z:\Tp forms\obj\Debug\net9.0\compressed\mnb4gj38vj-hrwsygsryq.gz
+Z:\Tp forms\obj\Debug\net9.0\compressed\xudutacpph-pk9g2wxc8p.gz
+Z:\Tp forms\obj\Debug\net9.0\compressed\3ixujtff4b-ft3s53vfgj.gz
+Z:\Tp forms\obj\Debug\net9.0\compressed\vuq8zial95-6cfz1n2cew.gz
+Z:\Tp forms\obj\Debug\net9.0\compressed\ufrdfzlfa7-6pdc2jztkx.gz
+Z:\Tp forms\obj\Debug\net9.0\compressed\2uv92ofe0f-493y06b0oq.gz
+Z:\Tp forms\obj\Debug\net9.0\compressed\uv2uesjpww-iovd86k7lj.gz
+Z:\Tp forms\obj\Debug\net9.0\compressed\5ljvsi9x9k-vr1egmr9el.gz
+Z:\Tp forms\obj\Debug\net9.0\compressed\xi376to0mf-kbrnm935zg.gz
+Z:\Tp forms\obj\Debug\net9.0\compressed\kw3w75e9a5-jj8uyg4cgr.gz
+Z:\Tp forms\obj\Debug\net9.0\compressed\7jbbqeuef8-y7v9cxd14o.gz
+Z:\Tp forms\obj\Debug\net9.0\compressed\qmcspkja72-notf2xhcfb.gz
+Z:\Tp forms\obj\Debug\net9.0\compressed\mh4xgosrx5-h1s4sie4z3.gz
+Z:\Tp forms\obj\Debug\net9.0\compressed\eiganxtfx6-63fj8s7r0e.gz
+Z:\Tp forms\obj\Debug\net9.0\compressed\o0navd98ae-0j3bgjxly4.gz
+Z:\Tp forms\obj\Debug\net9.0\compressed\ptoaglqv7f-47otxtyo56.gz
+Z:\Tp forms\obj\Debug\net9.0\compressed\dwhd2xq91t-4v8eqarkd7.gz
+Z:\Tp forms\obj\Debug\net9.0\compressed\atgauz6dxn-356vix0kms.gz
+Z:\Tp forms\obj\Debug\net9.0\compressed\8rcw6cpglh-83jwlth58m.gz
+Z:\Tp forms\obj\Debug\net9.0\compressed\kwznwxl3m7-mrlpezrjn3.gz
+Z:\Tp forms\obj\Debug\net9.0\compressed\95cqdo4alt-lzl9nlhx6b.gz
+Z:\Tp forms\obj\Debug\net9.0\compressed\d8zotk35z8-ag7o75518u.gz
+Z:\Tp forms\obj\Debug\net9.0\compressed\kol1shq3ol-x0q3zqp4vz.gz
+Z:\Tp forms\obj\Debug\net9.0\compressed\9fkb35rgrw-0i3buxo5is.gz
+Z:\Tp forms\obj\Debug\net9.0\compressed\9pe429lvp3-o1o13a6vjx.gz
+Z:\Tp forms\obj\Debug\net9.0\compressed\xu5sv7jqez-ttgo8qnofa.gz
+Z:\Tp forms\obj\Debug\net9.0\compressed\3y2ln44rci-2z0ns9nrw6.gz
+Z:\Tp forms\obj\Debug\net9.0\compressed\jnasws22cn-muycvpuwrr.gz
+Z:\Tp forms\obj\Debug\net9.0\compressed\feefy7u1lv-87fc7y1x7t.gz
+Z:\Tp forms\obj\Debug\net9.0\compressed\3662mj98rb-mlv21k5csn.gz
+Z:\Tp forms\obj\Debug\net9.0\compressed\mm589y1eyu-0h7huxrt2h.gz
+Z:\Tp forms\obj\Debug\net9.0\compressed\16c5kxpa5b-0h7huxrt2h.gz
+Z:\Tp forms\obj\Debug\net9.0\staticwebassets.build.json
+Z:\Tp forms\obj\Debug\net9.0\staticwebassets.build.json.cache
+Z:\Tp forms\obj\Debug\net9.0\staticwebassets.development.json
+Z:\Tp forms\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+Z:\Tp forms\obj\Debug\net9.0\Tp forms.dll
+Z:\Tp forms\obj\Debug\net9.0\refint\Tp forms.dll
+Z:\Tp forms\obj\Debug\net9.0\Tp forms.pdb
+Z:\Tp forms\obj\Debug\net9.0\Tp forms.genruntimeconfig.cache
+Z:\Tp forms\obj\Debug\net9.0\ref\Tp forms.dll

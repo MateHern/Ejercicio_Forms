@@ -1,8 +1,8 @@
 using System.Diagnostics;
 using Microsoft.AspNetCore.Mvc;
-using EJ4_FORM.Models;
+using Tp_forms.Models;
 
-namespace EJ4_FORM.Controllers;
+namespace Tp_forms.Controllers;
 
 public class HomeController : Controller
 {
