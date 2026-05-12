@@ -1,8 +1,8 @@
 using System.Diagnostics;
 using Microsoft.AspNetCore.Mvc;
-using Tp_forms.Models;
+using EJ4_FORM.Models;
 
-namespace Tp_forms.Controllers;
+namespace EJ4_FORM.Controllers;
 
 public class HomeController : Controller
 {
@@ -27,5 +27,25 @@ public class HomeController : Controller
     public IActionResult Error()
     {
         return View(new ErrorViewModel { RequestId = Activity.Current?.Id ?? HttpContext.TraceIdentifier });
+    }
+
+    public ActionResult GuardarDatos(string nombre, int edad, int DNI, string trabaja, string tipoEmpleo, double ingresos, 
+    string deudas, List<string> deudi, double monto, string plazo, string terminosyco){
+        bool accede = true;
+        if (edad < 18 || trabaja == "No" || ingresos < 250000 || monto < ingresos*5 || deudas == "Sí" || terminosyco == "No")
+        {
+           accede = false;
+            return View("denegado");
+        }
+        else{
+
+            accede = true;
+            return View("aceptado");
+        }
+
+        ViewBag.acceso = accede;
+        return View("denegado");
+
+
     }
 }
